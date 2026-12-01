@@ -26,7 +26,7 @@
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.3",
-    "@tsconfig/node22": "^22.0.6",
+    "@tsconfig/node22": "^22.0.7",
     "@types/jsdom": "^30.0.0",
     "@types/node": "^26.6.5",
     "@vitejs/plugin-vue": "^6.0.10",
